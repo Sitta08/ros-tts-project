@@ -1,0 +1,7 @@
+<launch>
+
+    <node pkg="tts_project" type="record_csv.py" name="record_csv_node" output="screen" />
+
+    <node pkg="tts_project" type="arduino_sensor.py" name="arduino_sensor_node" output="screen" />
+
+</launch>
